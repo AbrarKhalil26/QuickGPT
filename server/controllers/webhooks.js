@@ -1,5 +1,5 @@
 import Stripe from "stripe";
-import User from "../models/User";
+import User from "../models/User.js";
 
 export const stripewebhooks = async (req, res) => {
   const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
